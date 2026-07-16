@@ -42,9 +42,9 @@ jobs:
                   continue
               s2 = s
               if gm:
-                  s2 = s2.replace('<!-- 2e5aec4cbea2a92743279eb6922cdb1966dfdd75cf9ab5 -->', gm)
+                  s2 = s2.replace('<!-- 3865f703ae13fcf2634422c35eeb45b9ae -->', gm)
               if bm:
-                  s2 = s2.replace('<!--  -->', bm)
+                  s2 = s2.replace('<!-- 713e7ba6c64d65bd9789 -->', bm)
               if s2 != s:
                   p.write_text(s2, encoding='utf-8')
                   count += 1
